@@ -41,7 +41,7 @@ Then we modify our template.twig in this case html--node--184.html.twig to attac
 ```twig
 {% extends "html.html.twig" %}
  {% block library %}
-   {{ attach_library('sterling/event-benefit') }}
+   {{ attach_library('mytheme/event-benefit') }}
  {% endblock %}
 ```
 
