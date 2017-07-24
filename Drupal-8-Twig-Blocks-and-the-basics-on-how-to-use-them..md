@@ -9,7 +9,7 @@ https://ffwagency.com/digital-strategies-blog/power-extending-twig-templates
 http://running-on-drupal8.co.uk/blog/twig-blocks-drupal
 
 
-This is very useful for dropping libraries into templates so they only load on the pages they are needed. On once site we have two events that get their own webfont but we only want to load the proper font on the proper page.
+This is very useful for dropping libraries into templates so they only load on the pages they are needed. On one site we have two events that get their own webfont but we only want to load the proper font on the proper page.
 
 So in the html.html.twig file I added a twig block in the <head> tag. The twig block was empty but it’s now possible for it to be filled:
 
