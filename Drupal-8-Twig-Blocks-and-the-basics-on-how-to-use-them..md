@@ -3,7 +3,9 @@
 Twig Blocks are chunks of code that twig identifies as being variable. These are independant of Drupal and different from Drupal Blocks. Once a twig block has been identified in your parent template then it can be overridden in a more specific template without having the full template duplicated with a small change, example html.html.twig overridden by html--node--article.html.twig. 
 
 Some resources:
+
 https://ffwagency.com/digital-strategies-blog/power-extending-twig-templates
+
 http://running-on-drupal8.co.uk/blog/twig-blocks-drupal
 
 
@@ -41,7 +43,7 @@ Now that I have the two empty files, I need to add code to tell twig that it sho
 Next I need to let twig know what blocks I’m changing:
 ```
 {% block library %}
-  {{ attach_library('sterling/event-benefit') }}
+  {{ attach_library('mytheme/event-benefit') }}
 {% endblock %}
 ```
 From the code above you see the same beginning and end for the block that we identified in the parent file, html.html.twig. Then we put what we want to have that block be. Here we are using attach_library() to add our library. This overwrites what was there previously. So, if we had a font that was identified in the parent it would be replaced with our new fonts for those 2 pages.
@@ -50,9 +52,7 @@ This just scratches the surface of twig blocks. You are able to pull in the pare
 ```
 {% block library %}
   {{ parent }}
-  {{ attach_library('sterling/event-benefit') }}
+  {{ attach_library('mytheme/event-benefit') }}
 {% endblock %}
 ```
-This loads the parent library items and then pulls in the new library to the end. So you have the original and now your new library loading onto that specific page. There also is an include function, but I’ve not done anything with that yet.
-
-Inside this directory are the files for example on twig blocks.
+This loads the parent library items and then pulls in the new library to the end. So you have the original and now your new library loading onto that specific page.
